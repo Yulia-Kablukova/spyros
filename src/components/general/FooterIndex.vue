@@ -9,7 +9,6 @@ const isMobile = computed(() => {
 <template>
   <footer>
     <div>
-      <span>Продам гараж</span>
       Коплю на Белые ночи: <br v-if="isMobile" />+7 (983) 307-96-80 (Т-Банк).
     </div>
   </footer>
